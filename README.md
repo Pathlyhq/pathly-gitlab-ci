@@ -3,20 +3,22 @@
 **English** · [Français](README.fr.md) · [Español](README.es.md)
 
 
-[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com)
-[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com)
-[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers)
-[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup)
+[![Powered by Pathly](https://img.shields.io/badge/Powered%20by-Pathly-0B5FFF?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
+[![Website](https://img.shields.io/badge/Website-pathlyhq.com-111827?style=flat-square)](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
+[![API docs](https://img.shields.io/badge/API-developers-2563eb?style=flat-square)](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
+[![Start free](https://img.shields.io/badge/Solo-start%20free-16a34a?style=flat-square)](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
 
-> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com) ([sign up](https://pathlyhq.com/en/login?mode=signup)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers).
+> **Get started in one click.** Create a free account on [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) ([sign up](https://pathlyhq.com/en/login?mode=signup&utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)), create an API key in the console, then export `PATHLY_API_TOKEN`. This project is the official bridge to [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) — real-browser and HTTP checks for checkout, login and availability, with data hosted in the EU. Full API reference: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci).
 
-Reusable [GitLab CI/CD Components](https://docs.gitlab.com/ee/ci/components/) to add [Pathly](https://pathlyhq.com) monitoring visibility to your pipelines.
+**Guides:** [Pathly with GitLab CI](https://pathlyhq.com/en/developers/gitlab-ci?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) · [Try a Flow on your own site, no account needed](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
 
-[Developers (EN)](https://pathlyhq.com/en/developers) · [Développeurs (FR)](https://pathlyhq.com/fr/developers) · [pathlyhq.com](https://pathlyhq.com)
+Reusable [GitLab CI/CD Components](https://docs.gitlab.com/ee/ci/components/) to add [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) monitoring visibility to your pipelines.
+
+[Developers (EN)](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) · [Développeurs (FR)](https://pathlyhq.com/fr/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) · [pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
 
 > English is the default / canonical documentation language.
 
-**Author:** Simon Raynaud / keyral · **Company:** [Pathly](https://pathlyhq.com)
+**Author:** Simon Raynaud / keyral · **Company:** [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)
 
 ## Components
 
@@ -71,7 +73,7 @@ python scripts/pathly_cli.py ensure-scenario --scenario-json '{"name":"Home","ur
 # or: sh scripts/pathly.sh ping
 ```
 
-API reference: [Pathly developers](https://pathlyhq.com/en/developers).
+API reference: [Pathly developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci).
 
 ## Security
 
@@ -88,14 +90,14 @@ API reference: [Pathly developers](https://pathlyhq.com/en/developers).
 | [pathly-sdk-python](https://github.com/pathlyhq/pathly-sdk-python) | Python SDK |
 | [pathly-sdk-go](https://github.com/pathlyhq/pathly-sdk-go) | Go SDK |
 | [pathly-postman](https://github.com/pathlyhq/pathly-postman) | Postman collection |
-| [Pathly product](https://pathlyhq.com) | [Pathly monitoring](https://pathlyhq.com) |
+| [Pathly product](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) | [Pathly monitoring](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) |
 ## About Pathly
 
-[Pathly](https://pathlyhq.com) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing).
+[Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) is synthetic monitoring for agencies and e-commerce: replay the customer journey, catch broken checkouts before your clients call, and keep evidence (screenshot, step, runbook) ready for the invoice. Product: [pathlyhq.com](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) · Developers: [pathlyhq.com/en/developers](https://pathlyhq.com/en/developers?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci) · Status & pricing: [pathlyhq.com/en/pricing](https://pathlyhq.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci).
 
 ## Author
 
-Company: [Pathly](https://pathlyhq.com)  
+Company: [Pathly](https://pathlyhq.com/en?utm_source=github&utm_medium=readme&utm_campaign=pathly-gitlab-ci)  
 Author: Simon Raynaud / keyral  
 
 See [AUTHORS](./AUTHORS), [NOTICE](./NOTICE), [CHANGELOG](./CHANGELOG.md).
