@@ -24,6 +24,7 @@
 |-----------|------|
 | `pathly-ping` | Vérifie `PATHLY_API_TOKEN` via `GET /v1/usage` (403 = ok) |
 | `pathly-scenario` | Crée ou garantit un scénario HTTP par nom |
+| `pathly-replay` | Après une mise en ligne, Pathly rejoue les scénarios actifs du site et classe chacun (identique, changement voulu, régression) |
 
 Modèles dans [`templates/`](./templates/). Helpers dans [`scripts/`](./scripts/), tests à 100 % de couverture.
 
@@ -31,18 +32,21 @@ Modèles dans [`templates/`](./templates/). Helpers dans [`scripts/`](./scripts/
 
 ```yaml
 include:
-  - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.1.0/templates/pathly-ping.yml
+  - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.2.0/templates/pathly-ping.yml
     inputs:
       stage: test
-  - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.1.0/templates/pathly-scenario.yml
+  - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.2.0/templates/pathly-scenario.yml
     inputs:
       stage: deploy
       scenario_name: "Accueil production"
       scenario_url: "https://www.exemple.fr/"
       interval_sec: "300"
+  - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.2.0/templates/pathly-replay.yml
+    inputs:
+      site: shop.example
 ```
 
-Les modèles sont autonomes (aucun fichier de ce dépôt n'est téléchargé à l'exécution), donc `include: remote` fonctionne depuis toute instance GitLab. Épinglez un tag de release dans l'URL (`v0.1.0` ci-dessus), jamais `main`. Pour les utiliser comme composants CI/CD, recopiez ce dépôt dans votre propre instance GitLab et incluez `component: $CI_SERVER_FQDN/<groupe>/pathly-gitlab-ci/pathly-ping@<version>`.
+Les modèles sont autonomes (aucun fichier de ce dépôt n'est téléchargé à l'exécution), donc `include: remote` fonctionne depuis toute instance GitLab. Épinglez un tag de release dans l'URL (`v0.2.0` ci-dessus), jamais `main`. Pour les utiliser comme composants CI/CD, recopiez ce dépôt dans votre propre instance GitLab et incluez `component: $CI_SERVER_FQDN/<groupe>/pathly-gitlab-ci/pathly-ping@<version>`.
 
 Définir la variable CI/CD **masquée** `PATHLY_API_TOKEN` (`sp_…`) dans Paramètres → CI/CD → Variables. Ne jamais committer le jeton.
 
