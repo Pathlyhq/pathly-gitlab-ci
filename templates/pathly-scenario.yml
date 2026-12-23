@@ -2,7 +2,7 @@
 # Product: https://pathlyhq.com · Docs: https://pathlyhq.com/en/developers
 #
 # include:
-#   - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.1.0/templates/pathly-scenario.yml
+#   - remote: https://raw.githubusercontent.com/Pathlyhq/pathly-gitlab-ci/v0.2.0/templates/pathly-scenario.yml
 #     inputs:
 #       scenario_url: "https://www.example.com/"
 #
